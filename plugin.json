@@ -1,21 +1,28 @@
 {
   "metadata": {
-    "author": "Hà  Hiếu",
-    "description": "Kho tiện ích vBook cá nhân"
+    "name": "LXManga",
+    "author": "vbook",
+    "version": 1,
+    "source": "https://lxmanga.top",
+    "regexp": "(https?://)?(www\\.)?lx(manga|hentai)[a-z0-9]*\\.[a-z]{2,6}/truyen/.+",
+    "description": "Đọc truyện tranh tại LXManga",
+    "locale": "vi_VN",
+    "language": "javascript",
+    "type": "comic"
   },
-  "data": [
-    {
-      "name": "LXManga",
-      "author": "Hà  Hiếu",
-      "path": "https://raw.githubusercontent.com/hth7012-sketch/lxmanga/main/lxmanga/plugin.zip",
-
-      "version": 1,
-      "source": "https://lxmanga.top",
-      
-      "description": "Đọc truyện tranh tại LXManga",
-      "type": "comic",
-      "locale": "vi_VN",
-      "tag": "nsfw"
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "detail": "detail.js",
+    "search": "search.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "CONFIG_URL": {
+      "title": "Tên miền LXManga",
+      "mode": "input",
+      "default": "https://lxmanga.top"
     }
-  ]
+  }
 }
